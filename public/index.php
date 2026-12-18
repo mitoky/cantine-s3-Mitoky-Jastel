@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\ValidationSaisie;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -51,9 +52,18 @@ Flight::route('POST /reserver', function () {
     ];
     $dateJour = $saisie['date_jour'];
 
-    
-
     $pdo = Database::connexion();
+
+    // Contrôles dans l'ordre : R1, puis R2 (R3 et R4 seront ajoutés ici par B).
+    // Le premier refus s'affiche seul et rien n'est enregistré.
+    $erreur = ValidationSaisie::verifierR1($pdo, $saisie['client'], $saisie['couverts'], $saisie['menu'])
+        ?? ValidationSaisie::verifierR2($saisie['date_debut'], $saisie['date_fin']);
+
+    if ($erreur !== null) {
+        afficherAccueil($erreur, 'erreur', $saisie, $dateJour);
+        return;
+    }
+
     $stmt = $pdo->prepare(
         "INSERT INTO reservations
             (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation)
