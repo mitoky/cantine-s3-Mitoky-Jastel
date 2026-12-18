@@ -24,4 +24,4 @@ Une ligne par tâche (ou par correction importante).
 
 ## Apprentissages
 
-J'ai compris que la disponibilite se verifie jour par jour, avec seulement les réservations confirmées. J'ai compris aussi l'ordre de calcul du prix : base, majoration, remise, puis arrondi. Une erreur à ne plus faire : tester seulement les refus et oublier les cas acceptés.
+J'ai compis que la disponibilite se verifie jour par jour, avec seulement les reservation confirme,,J;ai compis auissi l'ordre de calcul du prix : base, majorifiaction, remise puis arrondi
