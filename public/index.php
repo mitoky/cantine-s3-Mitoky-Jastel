@@ -6,6 +6,7 @@ require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
 use App\ValidationSaisie;
+use App\Disponibilite;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -56,6 +57,17 @@ Flight::route('POST /reserver', function () {
 
     if ($erreur !== null) {
         afficherAccueil($erreur, 'erreur', $saisie, $dateJour);
+        return;
+    }
+
+    if (!Disponibilite::delaiRespecte($dateJour, $saisie['date_debut'])) {
+        afficherAccueil('R3 : la réservation doit commencer au moins 2 jours après la date du jour.', 'erreur', $saisie, $dateJour);
+        return;
+    }
+
+    $complet = Disponibilite::jourComplet($pdo, $saisie['date_debut'], $saisie['date_fin'], (int) $saisie['couverts']);
+    if ($complet !== null) {
+        afficherAccueil("R4 : plus assez de places le $complet (120 couverts maximum par jour).", 'erreur', $saisie, $dateJour);
         return;
     }
 
