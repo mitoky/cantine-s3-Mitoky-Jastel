@@ -4,8 +4,9 @@
 
 |            | Nom et prénom                  | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 | ---------- | ------------------------------ | ----------------- | ---------------------------- |
-| Étudiant A | RAZANAKOLONA Jastel Mika Kevin | ETU5043           | kevinjastel                  |
-| Étudiant B | RANDRIAMIHARISOA Mitoky        | ETU4669           | mitoky                       |
+| Etudiant A | RANDRIAMIHARISOA Mitoky        | ETU4669           | mitoky                       |
+| Etudiant B | RAZANAKOLONA Jastel Mika Kevin | ETU5043           | kevinjastel                  |
+
 
 Adresse du dépôt public : 
 
