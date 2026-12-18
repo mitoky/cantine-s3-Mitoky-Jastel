@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 
+use App\Annulation;
 use App\Database;
 use App\ValidationSaisie;
 use App\Disponibilite;
@@ -100,6 +101,15 @@ Flight::route('POST /reserver', function () {
     ]);
 
        afficherAccueil('Réservation enregistrée. Montant : ' . number_format($montant, 0, '', ' ') . ' Ar.', 'succes', [], $dateJour);
+});
+
+Flight::route('POST /annuler/@id', function (string $id) {
+    $data = Flight::request()->data;
+    $dateJour = (string) ($data->date_jour ?? '');
+
+    [$accepte, $message] = Annulation::annuler(Database::connexion(), $id, $dateJour);
+
+    afficherAccueil($message, $accepte ? 'succes' : 'erreur', [], $dateJour);
 });
 
 Flight::start();
