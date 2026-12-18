@@ -11,10 +11,10 @@
 
 Une ligne par demande.
 
-| N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
-|---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
+| N°  | Date | Outil  | Demande (résumé)                   | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
+| --- | ---- | ------ | ---------------------------------- | ------------------------------------------------ | ------------------ | -------------- |
+| 1   | 18   | claude | Fonction applique dans l'index.php | modifiee                                         |                    | 9739ac5        |
+| 2   |      |        |                                    |                                                  |                    |                |
 
 ## Bilan personnel
 
