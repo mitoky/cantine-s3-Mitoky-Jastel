@@ -11,10 +11,11 @@
 
 Une ligne par demande.
 
-| N°  | Date | Outil  | Demande (résumé)                   | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
-| --- | ---- | ------ | ---------------------------------- | ------------------------------------------------ | ------------------ | -------------- |
-| 1   | 18   | claude | Fonction applique dans l'index.php | modifiee                                         |                    | 9739ac5        |
-| 2   |      |        |                                    |                                                  |                    |                |
+| N°  | Date       | Outil  | Demande (résumé)                                | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite                                   | Hash du commit |
+| --- | ---------- | ------ | ----------------------------------------------- | ------------------------------------------------ | ---------------------------------------------------- | -------------- |
+| 1   | 2026-12-18 | claude | Fonction applique dans l'index.php              | modifiee                                         |                                                      | 9739ac5        |
+| 2   | 2026-12-18 | Claude | Code Diponibilite.php(R3 detai,R4 diponibilite) | modifiee                                         | Test des cas N1-15 à N1-24 sur la page               | 31487ab        |
+| 3   | 2026-12-18 | Claude | Branchement de R3 et R4 dans `index.php`        | rejetee                                          | N1-15, 16, 19, 21, 23 refusés. N1-17, 18, 20, 22, 24 | 381b4e8        |
 
 ## Bilan personnel
 
