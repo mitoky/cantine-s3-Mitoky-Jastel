@@ -12,10 +12,10 @@ Une ligne par tâche (ou par correction importante).
 
 | Date       | Tâche                                                                                           | Hash du commit | Jeux d'essai vérifiés (numéros)                                      | Relecture croisée (qui a relu, remarque) |
 | ---------- | ----------------------------------------------------------------------------------------------- | -------------- | -------------------------------------------------------------------- | ---------------------------------------- |
-| 2026-12-18 | Clone du dépôt, `composer install`, `php bin/init-db.php`, page affichée                        | HASH           | Page d'accueil affichée                                              |                                          |
+| 2026-12-18 | Clone du dépôt, `composer install`, `php bin/init-db.php`, page affichée                        |                | Page d'accueil affichée                                              |                                          |
 | 2026-12-18 | T3 : R3 (délai de 2 jours) et R4 (disponibilité jour par jour), fichier `src/Disponibilite.php` | 31487ab        | N1-15, N1-16, N1-17, N1-18, N1-19, N1-20, N1-21, N1-22, N1-23, N1-24 | À relire par Mitoky                      |
 | 2026-12-18 | T3 (correction) :  branchement de R3 et R4 dans `index.php`                                     | 381b4e8        | N1-15 à N1-24                                                        | À relire par Mitoky                      |
-| 2026-12-18 | T5 : calcul du montant (R5, R6, R7), fichier `src/Tarification.php`, enregistrement et message  | HASH           | N2-01 à N2-09                                                        | À relire par Mitoky                      |
+| 2026-12-18 | T5 : calcul du montant (R5, R6, R7), fichier `src/Tarification.php`, enregistrement et message  | 0e99fe8        | N2-01 à N2-09                                                        | À relire par Mitoky                      |
 
 ## Difficultés rencontrées
 
